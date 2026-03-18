@@ -1,0 +1,14 @@
+config.h
+.vscode/
+
+# Arduino / ESP32 build outputs
+*.bin
+*.elf
+*.map
+*.hex
+*.tmp
+*.o
+
+# Editor settings that are machine-specific
+.DS_Store
+Thumbs.db
